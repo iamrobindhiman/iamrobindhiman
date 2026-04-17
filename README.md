@@ -12,7 +12,8 @@ I work across **PHP**, **Magento 2 / Adobe Commerce** (including Hyvä), **Shopi
 
 - **E-commerce platforms:** Magento 2 / Adobe Commerce (with Hyvä), Shopify, WooCommerce
 - **CMS:** WordPress
-- **Languages:** PHP 8, JavaScript, Liquid, SQL
+- **Languages:** PHP 8, JavaScript / TypeScript, Liquid, SQL
+- **Frontend:** React, Next.js, Alpine.js, Tailwind CSS
 - **Other:** REST / GraphQL APIs, Composer packaging, MySQL, Redis, Elasticsearch
 
 ### What I'm interested in
